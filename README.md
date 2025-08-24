@@ -1,16 +1,16 @@
-## Hi there 👋
+## 🦊 Ахой!👋 Меня звут Дима!
 
-<!--
-**Foxyx25/Foxyx25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Младший разработчик
 
-Here are some ideas to get you started:
+## 🦊 Мои Hard Skills:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, Django, Flask
+- SQL, ORM
+- HTML, CSS, JS
+- C++, C#
+- lua
+- Blender
+
+## 🦊 Мои проекты:
+
+- [Шаблон-Сайт портфолио](https://foxyx25.github.io/dmytro_portfolio/)
