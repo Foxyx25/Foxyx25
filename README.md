@@ -9,7 +9,7 @@
 - HTML, CSS, JS
 - C++, C#
 - lua
-- Blender
+- Blender, Unity
 
 ## 🦊 Мои проекты:
 
